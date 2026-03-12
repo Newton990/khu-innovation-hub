@@ -1,0 +1,9 @@
+# Common temporary files and environment variables
+.DS_Store
+node_modules/
+.env
+*.log
+dist/
+build/
+.vscode/
+.idea/
